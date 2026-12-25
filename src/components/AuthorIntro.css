@@ -1,0 +1,163 @@
+.author-intro-section {
+  padding: 56px 20px;
+  background: linear-gradient(180deg, #ffffff 0%, #fffaf5 100%);
+}
+
+/* Main Card */
+.author-intro-container {
+  max-width: 1020px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 44px;
+  padding: 40px;
+  background-color: #ffffff;
+  border: 1px solid #f0e8e0;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(17, 24, 39, 0.05);
+  box-sizing: border-box;
+}
+
+/* Profile Image */
+.image-div {
+  flex: 0 0 240px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profile-image {
+  width: 240px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 16px;
+  border: 4px solid #fff3e6;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.14);
+}
+
+/* Headings */
+.mobile-heading {
+  display: none;
+}
+
+.desktop-heading {
+  display: block;
+}
+
+.author-eyebrow {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: #e55a00;
+  margin-bottom: 6px;
+}
+
+.user-name {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #1f2937;
+  margin: 0;
+  line-height: 1.2;
+  text-align: left;
+}
+
+.author-divider {
+  width: 48px;
+  height: 4px;
+  background: linear-gradient(90deg, #ff6a00, #ff9a3c);
+  border-radius: 999px;
+  margin: 12px 0 20px;
+}
+
+/* Content & Bio */
+.content-div {
+  flex: 1;
+  min-width: 0;
+}
+
+.bio {
+  font-size: 0.98rem;
+  line-height: 1.72;
+  color: #4b5563;
+  text-align: left;
+}
+
+.bio p {
+  margin: 0 0 14px;
+}
+
+.bio p:last-child {
+  margin-bottom: 0;
+}
+
+/* Tablet & Mobile */
+@media (max-width: 992px) {
+  .desktop-heading {
+    display: none;
+  }
+
+  .mobile-heading {
+    display: block;
+    text-align: left;
+  }
+
+  .author-intro-container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+    padding: 28px 24px;
+  }
+
+  .image-div {
+    flex: none;
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .profile-image {
+    width: 110px;
+    height: 110px;
+    border-radius: 14px;
+    flex-shrink: 0;
+  }
+
+  .user-name {
+    font-size: 1.75rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .author-intro-section {
+    padding: 36px 16px;
+  }
+
+  .bio {
+    font-size: 0.94rem;
+    line-height: 1.65;
+  }
+}
+
+@media (max-width: 415px) {
+  .author-intro-container {
+    padding: 20px 16px;
+    gap: 16px;
+  }
+
+  .image-div {
+    gap: 14px;
+  }
+
+  .profile-image {
+    width: 88px;
+    height: 88px;
+  }
+
+  .user-name {
+    font-size: 1.45rem;
+  }
+}

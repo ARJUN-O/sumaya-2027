@@ -1,0 +1,245 @@
+/* Featured Book Section */
+.featured-books {
+  padding: 72px 20px;
+  background: linear-gradient(180deg, #fffaf5 0%, #ffffff 100%);
+  text-align: center;
+}
+
+.featured-header {
+  margin-bottom: 40px;
+}
+
+.section-eyebrow {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: #e55a00;
+  margin-bottom: 6px;
+}
+
+.section-title {
+  font-size: 2.1rem;
+  margin: 0;
+  color: #1f2937;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-weight: 800;
+}
+
+.section-divider {
+  width: 56px;
+  height: 4px;
+  background: linear-gradient(90deg, #ff6a00, #ff9a3c);
+  border-radius: 999px;
+  margin: 12px auto 0;
+}
+
+/* Cards List */
+.books-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+/* Book Card */
+.book-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid #f0e8e0;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 6px 24px rgba(17, 24, 39, 0.05);
+  gap: 24px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.book-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 32px rgba(17, 24, 39, 0.09);
+}
+
+
+
+/* Uniform Cover Stage */
+.book-image-container {
+  flex: 0 0 220px;
+  width: 220px;
+  height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(145deg, #f8f4f0 0%, #efeae4 100%);
+  border-radius: 12px;
+  padding: 14px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.book-cover {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 6px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.16);
+  transition: transform 0.3s ease;
+}
+
+.book-card:hover .book-cover {
+  transform: scale(1.03);
+}
+
+/* Content Area */
+.book-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+  flex: 1;
+  min-width: 0;
+}
+
+.book-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.book-title {
+  font-size: 1.75rem;
+  color: #1f2937;
+  margin: 0;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.new-release-badge {
+  background: linear-gradient(135deg, #e63946, #ff5964);
+  color: #ffffff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 4px 10px;
+  border-radius: 999px;
+  box-shadow: 0 2px 8px rgba(230, 57, 70, 0.25);
+}
+
+/* Trope / Genre Tags */
+.book-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.book-tag {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: #b45309;
+  background-color: #fff3e6;
+  border: 1px solid #ffe0bf;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.book-description {
+  font-size: 0.98rem;
+  line-height: 1.68;
+  color: #4b5563;
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* CTA Button */
+.book-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #ff6a00, #e55a00);
+  color: #ffffff;
+  text-transform: uppercase;
+  font-size: 0.82rem;
+  letter-spacing: 0.06em;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+  box-shadow: 0 4px 12px rgba(255, 106, 0, 0.28);
+  align-self: center;
+  margin-top: 4px;
+}
+
+.book-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(255, 106, 0, 0.36);
+}
+
+/* Desktop Layout */
+@media (min-width: 769px) {
+  .book-card {
+    flex-direction: row;
+    text-align: left;
+    padding: 28px;
+    gap: 32px;
+  }
+
+  .book-header,
+  .book-tags {
+    justify-content: flex-start;
+  }
+
+  .book-button {
+    align-self: flex-start;
+  }
+}
+
+/* Mobile Layout */
+@media (max-width: 480px) {
+  .featured-books {
+    padding: 44px 16px;
+  }
+
+  .section-title {
+    font-size: 1.65rem;
+  }
+
+  .book-card {
+    padding: 18px;
+    gap: 16px;
+    border-radius: 14px;
+  }
+
+
+  .book-image-container {
+    width: 100%;
+    max-width: 260px;
+    height: 240px;
+    flex: none;
+  }
+
+  .book-title {
+    font-size: 1.45rem;
+  }
+
+  .book-button {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 20px;
+  }
+}
