@@ -23,7 +23,7 @@ const books = [
     title: "F2 Factor",
     badge: null,
     isNew: false,
-    tags: ["Feel-Good Romance", "Arranged Marriage", "Second Chances"],
+    tags: ["Feel-Good Romance", "Unexpected Marriage", "Second Chances"],
     cover: "/images/f2-factor-cover.jpeg",
     description: [
       "F2 Factor is a compelling feel-good romance that takes readers on a rollercoaster ride of emotions, love, and self-discovery. Twenty-one-year-old Freya Majid dreams of freedom and an exciting life as she prepares to pursue higher education in London, far away from her authoritarian and traditional parents. But fate has other plans.",
