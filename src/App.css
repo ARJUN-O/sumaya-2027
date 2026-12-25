@@ -19,9 +19,10 @@ body {
   margin-top: 80px; /* Avoid content being hidden under fixed navbar */
 }
 
-/* Main content section with padding */
+/* Main content section */
 .main-content {
-  padding: 20px;
+  width: 100%;
+  padding: 0;
 }
 
 /* Add padding to all sections to create spacing */

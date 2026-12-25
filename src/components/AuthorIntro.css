@@ -1,5 +1,5 @@
 .author-intro-section {
-  padding: 56px 20px;
+  padding: 28px 20px;
   background: linear-gradient(180deg, #ffffff 0%, #fffaf5 100%);
 }
 
@@ -11,7 +11,7 @@
   flex-direction: row;
   align-items: center;
   gap: 44px;
-  padding: 40px;
+  padding: 28px 36px;
   background-color: #ffffff;
   border: 1px solid #f0e8e0;
   border-radius: 20px;
@@ -69,7 +69,7 @@
   height: 4px;
   background: linear-gradient(90deg, #ff6a00, #ff9a3c);
   border-radius: 999px;
-  margin: 12px 0 20px;
+  margin: 8px 0 14px;
 }
 
 /* Content & Bio */
@@ -86,7 +86,7 @@
 }
 
 .bio p {
-  margin: 0 0 14px;
+  margin: 0 0 10px;
 }
 
 .bio p:last-child {
@@ -107,8 +107,8 @@
   .author-intro-container {
     flex-direction: column;
     align-items: flex-start;
-    gap: 22px;
-    padding: 28px 24px;
+    gap: 16px;
+    padding: 22px 20px;
   }
 
   .image-div {
@@ -133,7 +133,7 @@
 
 @media (max-width: 768px) {
   .author-intro-section {
-    padding: 36px 16px;
+    padding: 20px 16px;
   }
 
   .bio {
@@ -144,8 +144,8 @@
 
 @media (max-width: 415px) {
   .author-intro-container {
-    padding: 20px 16px;
-    gap: 16px;
+    padding: 16px;
+    gap: 12px;
   }
 
   .image-div {
